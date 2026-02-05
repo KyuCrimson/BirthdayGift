@@ -1,0 +1,68 @@
+body {
+	background: linear-gradient(to top,black, rgb(87, 2, 2), rgb(0, 0, 0));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+#img {
+    width: auto;
+    height: auto;
+    position: relative;
+    top: 100px;
+    left: 1000px;
+}
+#Welcome {
+    width: 200px;
+    height: 100px;
+    color: rgb(255, 255, 255);
+    font-family: "DM Sans", "Lato", sans-serif;
+    font-size: 5em;
+    text-align: center;
+    position: relative;
+    top: 150px;
+    left: 75px;
+}
+#Para1 {
+    width: 1000px;
+    height: 100px;
+    color: rgb(255, 255, 255);
+    font-family: "DM Sans", "Lato", sans-serif;
+    font-size: 1cm;
+    text-align: center;
+    position: relative;
+    top: 275px;
+    right: 125px;
+}
+#Gift {
+    width: 250px;
+    height: 250px;
+    text-align: center;
+    position: relative;
+    bottom: 200px;
+    left: 1100px;
+}
+#Gift button {
+    color: rgb(255, 255, 255);
+    font-family: "DM Sans", "Lato", sans-serif;
+    font-size: 1cm;
+    width: 1000px;
+    height: 100px;
+    text-align: center;
+    position: relative;
+    top: 0px;
+    right: 325px;
+    display: none;
+}
+#Gift:hover button {
+    color: rgb(255, 255, 255);
+    background-color: black;
+    font-family: "DM Sans", "Lato", sans-serif;
+    font-size: 1cm;
+    width: 250px;
+    height: 125px;
+    border-radius: 50px;
+    text-align: center;
+    position: relative;
+    top: 0px;
+    left: 50px;
+    display: block;
+}
